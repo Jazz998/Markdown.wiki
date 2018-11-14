@@ -22,12 +22,17 @@ El programa que use fue ZBrush
 [Mas información](https://github.com/Jazz998/Markdown/wiki/Diablo)
 
 ### Barroth
-Otro modelo que realice fue un monstruo de la saga de videojuegos Monster Hunter, el Barroth
+Otro modelo que realice fue un monstruo de la saga de videojuegos Monster Hunter, el Barroth.
+
 
 ![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Barroth/ref.jpg)
+
+Este modelo solo es un busto del Barroth, no llegue a modelar todo el cuerpo.
 
 ![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Barroth/victor-rodriguez-barroth01.jpg)
 [Mas información](https://github.com/Jazz998/Markdown/wiki/Barroth)
  
+### Robot
 
+![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Robot/victor-rodriguez-render01.jpg)
 
