@@ -12,7 +12,7 @@ Si quieres ver todos los trabajos que he realizado
 # Trabajos Destacados
 
 ### Diablo
-⋅⋅⋅Uno de los primeros modelos libres que realice fue el personaje diablo de el videojuego Diablo 3.
+...Uno de los primeros modelos libres que realice fue el personaje diablo de el videojuego Diablo 3.
  
 ![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Diablo/Ref.jpg)
 
