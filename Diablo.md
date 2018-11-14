@@ -1,0 +1,1 @@
+![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Diablo/victor-rodriguez-zbrush-document04.jpg)
