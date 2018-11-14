@@ -16,4 +16,13 @@ Uno de los primeros modelos libres que realice fue el personaje diablo de el vid
  
 ![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Diablo/Ref.jpg)
 
+Este modelo lo realice como trabajo para el cole. 
+El programa que use fue ZBrush
+![Texto alternativo](https://github.com/Jazz998/Markdown/blob/master/Imagenes/Diablo/victor-rodriguez-zbrush-document04.jpg)
+[Mas información](https://github.com/Jazz998/Markdown/wiki/Diablo)
+
+### Barroth
+
+ 
+
 
